@@ -13,7 +13,7 @@ In the interest of maintaining a healthy work/life balance, I don't do a lot of 
 
   IPA Reader is a text-to-speech reader for [International Phoenetic Alphabet](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet) notation. I use it mostly for figuring out how to pronounce things I've stumbled onto on Wikipedia, but others have found it useful for learning new languages, sharing their name pronunciations asynchronously, and even building their own [conlangs](https://en.wikipedia.org/wiki/Constructed_language).
 
-  The project started as a means to learn and practice some of the offerings available from AWS, primarily relying on Amazon Polly. The [original version](https://ipa-reader.xyz) also made use of Lambda, API Gateway, and S3.
+  The project started as a means to learn and practice some of the offerings available from AWS, primarily relying on Amazon Polly. (The [original version](https://cuttlesoft.com/blog/2018/09/13/pronouncing-things-with-amazons-polly/) also made use of Lambda, API Gateway, and S3.)
 
 </aside>
 

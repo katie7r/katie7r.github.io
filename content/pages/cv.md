@@ -48,7 +48,7 @@ url: "/cv/"
   OSX, Linux, Windows, Docker, AWS
 
   <!--
-  ...TBD whether I feel this section is still any use; all should probably be assumed after > 13 years, right?
+  ...TBD whether I feel this section is still any use; all these and more should probably be a given after > 13 years, right?
 
   #### Processes & Paradigms
 
@@ -81,7 +81,17 @@ url: "/cv/"
 
   <!-- I prefer not to so readily publish the details of whatever position I'm currently in, but neither do I wish my CV to grow years out-of-date in the meantime; I've settled, instead of either, on updating details here but keeping them commented out while I remain in the role. -->
 
-  <!-- TODO: Update this. It's been two years, but I should probably do this annually so it's not so painful every time... -->
+  <!--
+  - Built new features, fixed bugs, and improved existing code across numerous domains and initiatives as an individual contributor.
+  - Drove team growth through code review, knowledge sharing, documentation, and pair programming.
+  - Introduced developer experience improvements through code generators, reusable abstractions, meta-programming, etc.
+
+  **Selected initiatives:**
+
+  1. Proposed, architected, and implemented full rewrite of a particularly problematic feature, which reduced customer issues from dozens of significant (often blocking) reports the year prior to no major issues reported the year following; designed refactor to enable and support further (and previously untenable) feature improvements.
+  1. Planned and led implementation on a greenfield feature to meet the needs of our (to date) largest customer, managing work across multiple engineers; feature released to immediate use with no bugs reported and saw rapid opt-in adoption with no additional marketing.
+  1. Introduced and maintained a reusable and deterministic code generator, which fully eliminated repetitive and duplicative work across the entire engineering organization for each new feature add.
+  -->
 
   ### Senior Software Engineer
 
