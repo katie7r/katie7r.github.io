@@ -37,11 +37,11 @@ url: "/cv/"
 
   #### Languages & Frameworks
 
-  Ruby (Rails), JavaScript (React, jQuery, Vue.js, Ember.js, Angular/JS), GraphQL, Python (Django, Flask), HTML & CSS (+preprocessors)
+  Ruby (Rails), JavaScript (TypeScript, React, jQuery, Vue.js, Ember.js, Angular), GraphQL, Python (Django, Flask), HTML & CSS (+preprocessors)
 
   #### Tools & Software
 
-  SQL (PostgreSQL, MySQL), Git, GitHub, Notion, Jira/Atlassian suite, Postman, command line
+  SQL (PostgreSQL, MySQL), Sidekiq, Git, GitHub, Notion, Jira/Atlassian suite, Postman, command line
 
   #### Platforms
 
