@@ -84,7 +84,7 @@ url: "/cv/"
   <!--
   - Built new features, fixed bugs, and improved existing code across numerous domains and initiatives as an individual contributor.
   - Drove team growth through code review, knowledge sharing, documentation, and pair programming.
-  - Introduced developer experience improvements through code generators, reusable abstractions, meta-programming, etc.
+  - Introduced developer experience improvements via code generators, reusable abstractions, meta-programming, etc.
 
   **Selected initiatives:**
 
