@@ -18,17 +18,6 @@ url: "/cv/"
   - [{{< svg "icons/layout.svg" >}} k7r.me](https://k7r.me)
   - {{< svg "icons/map-pin.svg" >}} Austin, TX
 
-  <div class="cv-edu-print">
-
-  ## Education
-
-  #### University of Florida, 2012
-
-  B.S. Psychology,
-  Educational Studies & Zoology minors
-
-  </div>
-
   </div>
 
   <div class="cv-side-left">
@@ -37,18 +26,22 @@ url: "/cv/"
 
   #### Languages & Frameworks
 
-  Ruby (Rails), JavaScript (TypeScript, React, jQuery, Vue.js, Ember.js, Angular), GraphQL, Python (Django, Flask), HTML & CSS (+preprocessors)
+  Ruby (Rails), JavaScript (TypeScript, React, jQuery, Vue.js, Ember.js, Angular), GraphQL, SQL (PostgreSQL, MySQL), Python (Django, Flask), HTML & CSS (+preprocessors)
 
   #### Tools & Software
 
-  SQL (PostgreSQL, MySQL), Sidekiq, Git, GitHub, Notion, Jira/Atlassian suite, Postman, command line
+  Git, GitHub, Claude Code, CI/CD (GitHub Actions, CircleCI), Sidekiq, Postman, Notion, Jira/Atlassian suite, command line
+
+  #### Domains & Compliance
+
+  Health tech (EHR, practice management, clinical workflows), HIPAA, PHI/PII-handling, role-based access controls, third-party API integrations, safety audits (healthcare, aviation), education tech
+
+  <!--
+  ...TBD whether I feel these sections are still any use; all these and more should probably be a given after > 13 years, right?
 
   #### Platforms
 
   OSX, Linux, Windows, Docker, AWS
-
-  <!--
-  ...TBD whether I feel this section is still any use; all these and more should probably be a given after > 13 years, right?
 
   #### Processes & Paradigms
 
@@ -71,27 +64,31 @@ url: "/cv/"
 </section>
 <section class="cv-main">
 
+  <!-- <div class="cv-summary">
+
+  ## Summary
+
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+  </div> -->
+
   ## Work Experience
 
   ### Senior Software Engineer
 
-  #### Healthie (2024 - Present)
+  #### Healthie (September 2024 - December 2026)
 
   *Healthie is an all-in-one practice management platform and EHR designed specifically for health and wellness providers and their clients.*
 
-  <!-- I prefer not to so readily publish the details of whatever position I'm currently in, but neither do I wish my CV to grow years out-of-date in the meantime; I've settled, instead of either, on updating details here but keeping them commented out while I remain in the role. -->
-
-  <!--
-  - Built new features, fixed bugs, and improved existing code across numerous domains and initiatives as an individual contributor.
-  - Drove team growth through code review, knowledge sharing, documentation, and pair programming.
-  - Introduced developer experience improvements via code generators, reusable abstractions, meta-programming, etc.
+  - Implemented new features, resolved customer issues, and improved existing code across diverse domains, including being the primary engineer on more than a dozen distinct initiatives, as an individual contributor.
+  - Drove team growth through in-depth code review, knowledge sharing presentations, documentation, and pair programming.
+  - Built and shared developer experience tools and reusable abstractions for fellow engineers (e.g., Rails generators, validation helpers, reusable components) that became team standards.
 
   **Selected initiatives:**
 
-  1. Proposed, architected, and implemented full rewrite of a particularly problematic feature, which reduced customer issues from dozens of significant (often blocking) reports the year prior to no major issues reported the year following; designed refactor to enable and support further (and previously untenable) feature improvements.
-  1. Planned and led implementation on a greenfield feature to meet the needs of our (to date) largest customer, managing work across multiple engineers; feature released to immediate use with no bugs reported and saw rapid opt-in adoption with no additional marketing.
-  1. Introduced and maintained a reusable and deterministic code generator, which fully eliminated repetitive and duplicative work across the entire engineering organization for each new feature add.
-  -->
+  1. Proposed, architected, and implemented full rewrite of a problematic core feature, which reduced customer reports from dozens of blocking issues the year prior to none the year following. Designed rewrite to enable further feature improvements and remain durable (~70% of original rewrite unchanged the following year).
+  1. Planned and led a greenfield feature for then-largest customer, managing work across multiple engineers; feature released to immediate use with no bugs reported (and ~75% of original code unchanged after six months) and saw rapid opt-in adoption with no additional marketing.
+  1. Recognized opportunity to replace error-prone copy-paste-update workflow with code generation, introducing and maintaining a reusable and deterministic code generator, which fully eliminated repetitive and duplicative work across the entire engineering organization for each new feature add. Later incorporated into shared Claude skill to further expand its usability for 70+ engineers.
 
   ### Senior Software Engineer
 
@@ -101,8 +98,8 @@ url: "/cv/"
 
   - Fulfilled various roles across more than two dozen client projects over 8+ years: project lead, technical lead, software architect, individual contributor as full stack/backend/frontend engineer, product manager, project manager, and client support.
   - Supported team and team members’ development and growth through pair programming, code review, developer retrospectives, and internal knowledge sharing presentations.
-  - Created both long-form and short-form content for Cuttlesoft's website, which became a significant driver of site traffic as well as community engagement.
   - Acted as Cuttlesoft's "resident Ruby on Rails expert," including reviewing brownfield project codebases, assessing and selecting third-party gems for individual project and standard team use, architecting and planning new development, etc.
+  - Created both long-form and short-form content for Cuttlesoft's website, which became a significant driver of site traffic as well as of community engagement.
 
   **Selected client project examples:**
 
@@ -116,8 +113,7 @@ url: "/cv/"
 
   *Shadow Health was a nursing education software company that was acquired by Elsevier in 2021; in 2015, the software had been adopted at over 600 institutions in multiple countries and grew to support over 50,000 users from its founding in 2012.*
 
-  - Responsibilities included: feature development, code review, bug resolution,
-  technical and non-technical documentation, performance monitoring
+  - Responsibilities included: feature development, code review, bug resolution, technical and non-technical documentation, performance monitoring
   - Facilitated adoption at 10 institutions by coordinating with external teams and developing custom product integrations; reduced report requests, improved user experience, and systematized data collection by redesigning the user enrollment process; improved feedback and grading tools for end users by redesigning and automating delivery of user performance results; provided administrators greater control of site functionality and better insight into app usage by building internal administrative tools; improved stability and user experience for curriculum builders by redesigning the end user content customization interface.
 
 </section>
