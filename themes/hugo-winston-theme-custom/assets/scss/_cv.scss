@@ -1,19 +1,31 @@
 .cv {
-  .cv-main {
+  margin-top:-45px;
+
+  .cv-contact, .cv-contact-compact {
+    order: 1;
+  }
+
+  .cv-summary {
     order: 2;
   }
 
   .cv-side {
-    margin-bottom: 30px;
-    order: 1;
-  }
-
-  .cv-edu-end {
-    display: block;
     order: 3;
   }
 
-  .cv-edu, .cv-edu-print {
+  .cv-exp {
+    order: 4;
+  }
+
+  .cv-edu, .cv-edu-end {
+    order: 5;
+  }
+
+  .cv-contact-compact, .cv-edu-end {
+    display: block;
+  }
+
+  .cv-contact, .cv-edu {
     display: none;
   }
 
@@ -31,7 +43,7 @@
     line-height: 1.4;
   }
 
-  #contact + ul {
+  .cv-contact ul, .cv-contact-compact ul {
     margin-left: 0;
 
     li {
@@ -54,29 +66,59 @@
     }
   }
 
-  @include breakpoint('small') {
-    display: flex;
-    flex-direction: row;
+  // tmp til summary
 
-    .cv-main {
-      flex: 1;
-      margin-right: 2.5em;
-      order: 1;
+  .cv-contact {
+    display: block;
+    margin-top: 60px;
+  }
+
+  // .cv-contact ul {
+  //   margin-top: 0;
+  // }
+
+  // .cv-contact-compact ul {
+  //   display: flex;
+  //   flex-wrap: wrap;
+  //   margin-top: 70px;
+
+  //   li {
+  //     width: 50%;
+  //   }
+  // }
+
+  @include breakpoint('small') {
+    .cv-intro, .cv-main {
+      display: flex;
+      flex-direction: row;
     }
 
-    .cv-side {
-      flex: 0;
-      min-width: 25ex;
+    .cv-summary, .cv-exp {
+      flex: 1;
+      margin-right: 2.5em;
       order: 2;
     }
 
-    .cv-edu-print, .cv-edu-end {
-      display: none;
+    .cv-contact, .cv-side {
+      flex: 0;
+      min-width: 25ex;
+      order: 3;
     }
+
+    .cv-contact {
+      display: block;
+      // tmp til summary
+      margin-top: 0;
+    }
+
 
     .cv-edu {
       display: block;
       margin-top: 20px;
+    }
+
+    .cv-contact-compact, .cv-edu-end {
+      display: none;
     }
   }
 }

@@ -16,7 +16,7 @@
 
     .author {
       margin-top: 0;
-      margin-bottom: 30px;
+      margin-bottom: 0; // 30px;
     }
 
     .wrapper {
@@ -67,7 +67,7 @@
       display: flex;
       flex-direction: row;
 
-      .cv-side-left {
+      .cv-skills {
         flex: 1;
         margin-right: 2.5em;
         order: 1;
@@ -77,19 +77,19 @@
         }
       }
 
-      .cv-side-right {
+      .cv-contact {
         flex: 0;
         min-width: 25ex;
         order: 2;
       }
     }
 
-    .cv-edu {
+    .cv-summary, .cv-edu {
       display: none;
     }
 
-    .cv-main {
-      margin-top: -15px;
-    }
+    // .cv-main {
+    //   margin-top: -30px;
+    // }
   }
 }
