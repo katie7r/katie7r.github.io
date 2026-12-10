@@ -7,6 +7,14 @@
 
   .cv-summary {
     order: 2;
+
+    // tmp til summary
+    @include breakpoint('small') {
+      max-width: 500px;
+    }
+    @include breakpoint('medium') {
+      max-width: calc(100% - 25ex);
+    }
   }
 
   .cv-side {
@@ -66,26 +74,24 @@
     }
   }
 
-  // tmp til summary
-
-  .cv-contact {
-    display: block;
-    margin-top: 60px;
+  .cv-contact ul {
+    margin-top: 0;
   }
 
-  // .cv-contact ul {
-  //   margin-top: 0;
-  // }
+  .cv-contact-compact ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 70px;
 
-  // .cv-contact-compact ul {
-  //   display: flex;
-  //   flex-wrap: wrap;
-  //   margin-top: 70px;
+    li {
+      min-width: fit-content;
+      width: 100%;
 
-  //   li {
-  //     width: 50%;
-  //   }
-  // }
+      @include breakpoint('tiny') {
+        width: 50%;
+      }
+    }
+  }
 
   @include breakpoint('small') {
     .cv-intro, .cv-main {
@@ -105,19 +111,28 @@
       order: 3;
     }
 
-    .cv-contact {
-      display: block;
-      // tmp til summary
-      margin-top: 0;
-    }
+    // tmp til summary
+    // .cv-contact {
+    //   display: block;
+    // }
 
+    // tmp til summary
+    .cv-contact-compact ul {
+      margin-top: 10px;
+    }
+    .cv-skills {
+      margin-top: -90px;
+    }
+    // /tmp til summary
 
     .cv-edu {
       display: block;
       margin-top: 20px;
     }
 
-    .cv-contact-compact, .cv-edu-end {
+    // tmp til summary
+    // .cv-contact-compact, .cv-edu-end {
+    .cv-edu-end {
       display: none;
     }
   }
