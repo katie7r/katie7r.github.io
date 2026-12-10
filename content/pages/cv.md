@@ -28,7 +28,7 @@ url: "/cv/"
 
   </div>
 
-  <!-- Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. -->
+  Full-stack software engineer with 13 years of experience building and maintaining production systems, from greenfield products to complex rewrites, most recently in health tech with Ruby on Rails and React. Passionate about doing mission-driven work and making an actual impact for people, whether customers or colleagues, through software.
 
   </div>
 

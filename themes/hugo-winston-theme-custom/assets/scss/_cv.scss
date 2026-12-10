@@ -7,14 +7,6 @@
 
   .cv-summary {
     order: 2;
-
-    // tmp til summary
-    @include breakpoint('small') {
-      max-width: 500px;
-    }
-    @include breakpoint('medium') {
-      max-width: calc(100% - 25ex);
-    }
   }
 
   .cv-side {
@@ -111,28 +103,16 @@
       order: 3;
     }
 
-    // tmp til summary
-    // .cv-contact {
-    //   display: block;
-    // }
-
-    // tmp til summary
-    .cv-contact-compact ul {
-      margin-top: 10px;
+    .cv-contact {
+      display: block;
     }
-    .cv-skills {
-      margin-top: -90px;
-    }
-    // /tmp til summary
 
     .cv-edu {
       display: block;
       margin-top: 20px;
     }
 
-    // tmp til summary
-    // .cv-contact-compact, .cv-edu-end {
-    .cv-edu-end {
+    .cv-contact-compact, .cv-edu-end {
       display: none;
     }
   }
