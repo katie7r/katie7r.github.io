@@ -3,7 +3,7 @@
 {{ define "main" }}
 
   {{ if .Site.Params.showAuthorOnPages }}
-    {{ if eq .Title "CV" }}
+    {{ if eq .Title "CV" }} <!-- @ Cover Letter -->
       {{ partial "author-large.html" . }}
     {{ else }}
       {{ partial "author.html" . }}

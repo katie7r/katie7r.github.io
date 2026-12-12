@@ -82,4 +82,32 @@
       display: none;
     }
   }
+
+  // // @ Cover Letter
+  // // ...don't mind me, just here reusing most of my print styles for a quick-and-dirty
+  // // way to get a cover letter in roughly the same style as my saved CV, on demand.
+
+  // .cv, .author {
+  //   padding-left: 30px;
+  //   padding-right: 30px;
+  // }
+
+  // .cv-cover {
+  //   font-size: 16px;
+  //   margin-top: 45px;
+
+  //   p:nth-last-child(2) {
+  //     margin-top: 30px;
+  //   }
+  //   // this is wild, but left-aligned it looks like an email and right-alighted it looks like a mistake,
+  //   // though traditional; this splits the difference and looks tidy and intentional if a little unconventional
+  //   p:nth-last-child(2),
+  //   p:last-child {
+  //     text-align: center;
+  //   }
+  // }
+
+  // .cv-main, .cv-edu-end {
+  //   display: none !important;
+  // }
 }

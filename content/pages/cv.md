@@ -1,5 +1,5 @@
 ---
-title: "CV"
+title: "CV" # @ Cover Letter
 url: "/cv/"
 ---
 
@@ -29,6 +29,8 @@ url: "/cv/"
   </div>
 
   Full-stack software engineer with 13 years of experience building and maintaining production systems, from greenfield products to complex rewrites, most recently in health tech with Ruby on Rails and React. Passionate about doing mission-driven work and making an actual impact for people, whether customers or colleagues, through software.
+
+  <!-- <div class="cv-cover"></div> -->
 
   </div>
 
